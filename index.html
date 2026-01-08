@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Recrutement BCSO - San Andreas</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #1a1a1a;
+            color: #f4f4f4;
+            margin: 0;
+            line-height: 1.6;
+        }
+        header {
+            background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('https://i.imgur.com/your-image-here.jpg'); /* Ajoute une image de fond GTA ici */
+            background-size: cover;
+            color: #d4af37;
+            text-align: center;
+            padding: 60px 20px;
+            border-bottom: 5px solid #d4af37;
+        }
+        .container {
+            max-width: 800px;
+            margin: 20px auto;
+            background: #2c2c2c;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 0 20px rgba(0,0,0,0.5);
+        }
+        h1, h2 { text-transform: uppercase; letter-spacing: 2px; }
+        .status { color: #2ecc71; font-weight: bold; }
+        
+        /* Formulaire */
+        form { display: flex; flex-direction: column; }
+        label { margin-top: 15px; font-weight: bold; color: #d4af37; }
+        input, textarea, select {
+            padding: 10px;
+            margin-top: 5px;
+            border-radius: 4px;
+            border: 1px solid #444;
+            background: #3d3d3d;
+            color: white;
+        }
+        button {
+            margin-top: 30px;
+            padding: 15px;
+            background: #d4af37;
+            color: #1a1a1a;
+            border: none;
+            font-weight: bold;
+            cursor: pointer;
+            text-transform: uppercase;
+            transition: 0.3s;
+        }
+        button:hover { background: #b8962d; }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Blaine County Sheriff's Office</h1>
+    <p><i>"Obedience to the Law is Liberty"</i></p>
+</header>
+
+<div class="container">
+    <h2>Dossier de Candidature</h2>
+    <p>Statut des recrutements : <span class="status">OUVERT</span></p>
+    <hr>
+
+    <form action="#" method="POST">
+        <h3>Section Hors-RP (OOC)</h3>
+        <label>Votre Prénom / Pseudo Discord</label>
+        <input type="text" placeholder="Ex: Jean#1234" required>
+        
+        <label>Âge (IRL)</label>
+        <input type="number" min="15" required>
+
+        <h3>Section En-Jeu (IC)</h3>
+        <label>Identité du personnage (Prénom & Nom)</label>
+        <input type="text" placeholder="Ex: John Doe" required>
+
+        <label>Numéro de téléphone</label>
+        <input type="text" placeholder="555-XXXX">
+
+        <label>Vos motivations (Pourquoi le BCSO ?)</label>
+        <textarea rows="5" placeholder="Développez vos raisons ici..."></textarea>
+
+        <label>Expériences passées (LSPD, EMS, etc.)</label>
+        <textarea rows="3"></textarea>
+
+        <label>Acceptez-vous d'obéir aux ordres de la hiérarchie ?</label>
+        <select>
+            <option>Oui, absolument</option>
+            <option>Non</option>
+        </select>
+
+        <button type="submit">Envoyer ma candidature</button>
+    </form>
+</div>
+
+<footer style="text-align: center; margin: 40px; font-size: 0.8em; color: #777;">
+    &copy; 2024 BCSO Recruitment Division - Los Santos County
+</footer>
+
+</body>
+</html>
